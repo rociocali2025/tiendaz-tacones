@@ -1,0 +1,41 @@
+/**/
+.grid-main{
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    background: red;
+}
+
+.grid-container-1{
+    display: grid;
+    background: yellow ;
+    padding: 20px;
+    
+}
+
+.grid-container-2{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background: pink;
+    padding: 10px;
+}
+.grid-item{
+    background-color:beige ;
+    color: brown;
+    padding: 20px;
+    text-align: center;
+    font-size:  20px;
+    border-radius:  20px;
+}
+.grid-item img{
+    width: 100%;
+}
+
+.about_your_shop{
+    background-color:green ;
+    color: brown;
+    padding: 20px;
+    text-align: center;
+    font-size:  20px;
+    border-radius:  20px;
+}
