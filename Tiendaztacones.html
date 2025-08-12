@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>FashionStyle - Tienda de Ropa</title>
+    <style>
+        /* Estilos básicos para que se vea presentable sin el CSS externo */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #f8f9fa;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e1e1e1;
+        }
+        #logo img {
+            border-radius: 50%;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #007bff;
+        }
+        form {
+            display: flex;
+        }
+        input[type="text"] {
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px 0 0 4px;
+        }
+        input[type="submit"] {
+            padding: 8px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+        }
+        #hero {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1920x600');
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .productos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .producto {
+            border: 1px solid #ddd;
+            margin: 10px;
+            padding: 15px;
+            width: 250px;
+            text-align: center;
+        }
+        .producto img {
+            max-width: 100%;
+            height: auto;
+        }
+        .precio {
+            font-weight: bold;
+            color: #007bff;
+            font-size: 1.2em;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <section id="inicio">
+            <div id="logo">
+                <img src="https://static.vecteezy.com/system/resources/previews/007/965/698/non_2x/logo-illustration-little-big-line-art-style-free-vector.jpg"
+                    alt="Logo FashionStyle" width="100" height="100">
+            </div>
+            <div>
+                <form action="#" method="post">
+                    <input type="text" placeholder="Buscar productos...">
+                    <input type="submit" value="Buscar">
+                </form>
+            </div>
+            <div>
+                <nav>
+                    <a href="#inicio">Inicio</a> |
+                    <a href="#nosotros">Nosotros</a> |
+                    <a href="#productos">Tienda</a> |
+                    <a href="#contacto">Contacto</a>
+                </nav>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Bienvenidos a FashionStyle</h1>
+            <p>Descubre las últimas tendencias en moda para esta temporada</p>
+            <a href="#productos" class="btn">Ver colección</a>
+        </section>
+
+        <section id="destacados">
+            <h2>Productos Destacados</h2>
+            <div class="productos">
+                <div class="producto">
+                    <img src="https://via.placeholder.com/250x300" alt="Camiseta básica">
+                    <h3>Camiseta Básica</h3>
+                    <p>Camiseta de algodón 100% en varios colores</p>
+                    <p class="precio">$19.99</p>
+                    <button>Añadir al carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="https://via.placeholder.com/250x300" alt="Jeans ajustados">
+                    <h3>Jeans Ajustados</h3>
+                    <p>Jeans de mezclilla de alta calidad</p>
+                    <p class="precio">$49.99</p>
+                    <button>Añadir al carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="https://via.placeholder.com/250x300" alt="Vestido floral">
+                    <h3>Vestido Floral</h3>
+                    <p>Vestido de verano con estampado floral</p>
+                    <p class="precio">$39.99</p>
+                    <button>Añadir al carrito</button>
+                </div>
+                <div class="producto">
+                    <img src="https://via.placeholder.com/250x300" alt="Chaqueta denim">
+                    <h3>Chaqueta Denim</h3>
+                    <p>Chaqueta de mezclilla clásica</p>
+                    <p class="precio">$59.99</p>
+                    <button>Añadir al carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros">
+            <h2>Sobre Nosotros</h2>
+            <p>FashionStyle es una tienda de ropa comprometida con ofrecer las últimas tendencias de moda a precios accesibles. Nuestro objetivo es que todos puedan expresar su estilo personal a través de nuestra ropa.</p>
+            <p>Fundada en 2010, hemos crecido de una pequeña boutique a una tienda reconocida a nivel nacional.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <input type="text" placeholder="Nombre" required><br>
+                <input type="email" placeholder="Email" required><br>
+                <textarea placeholder="Mensaje" required></textarea><br>
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 FashionStyle - Todos los derechos reservados</p>
+        <p>Síguenos en redes sociales: 
+            <a href="#">Facebook</a> | 
+            <a href="#">Instagram</a> | 
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+</body>
+</html><
